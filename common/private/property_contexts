@@ -85,3 +85,7 @@ ro.product.fingerprint u:object_r:build_prop:s0 exact string
 
 # Play Integrity staging props read by bionic in DroidGuard
 persist.sys.pif.                       u:object_r:pif_prop:s0
+
+# Spoofing defaults (device tree overridable)
+ro.rising.spoof.pif                 u:object_r:exported_config_prop:s0 exact bool
+ro.rising.spoof.trickystore         u:object_r:exported_config_prop:s0 exact bool
